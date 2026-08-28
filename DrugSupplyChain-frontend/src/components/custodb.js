@@ -164,7 +164,7 @@ const CustomerDashboard = () => {
         {journey.length > 0 && (
           <div style={{ marginTop: "20px" }}>
             <h4>Journey Details:</h4>
-            <table style={{ borderCollapse: "collapse", width: "100%" }}>
+            {/* <table style={{ borderCollapse: "collapse", width: "100%" }}>
               <thead>
                 <tr>
                   <th style={thStyle}>From</th>
@@ -183,7 +183,7 @@ const CustomerDashboard = () => {
                   </tr>
                 ))}
               </tbody>
-            </table>
+            </table> */}
 
             <div style={{ marginTop: "20px" }}>
               <h4>Scan QR to view journey:</h4>
